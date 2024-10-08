@@ -1,3 +1,5 @@
+You should read the Basic Gravestone page first 😉
+
 ## The Structure 
 
 ```json
