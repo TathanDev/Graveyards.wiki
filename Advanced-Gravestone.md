@@ -4,6 +4,7 @@
 {
   "id": "graveyards:rising_of_the_dead",
   "level": 1,
+  "mod_required" : "minecraft"
   "monsters": [
     {
       "type": "minecraft:zombie",
@@ -44,6 +45,8 @@
   ]
 }
 ```
+`mod_required` : the mod that is required for the gravestone to be started
+
 `attributes` : a list of MonsterAttribute
 
 **MonsterAttribute**
@@ -64,4 +67,4 @@
 
 *** 
 
-`actions` : a list of ResourceKey of GravestoneActions
+`actions` : a list of ResourceKey of GravestoneActions (The default ones can be seen here : [https://github.com/TathanDev/Graveyards/wiki/Gravestone-Actions#default-available-actions](https://github.com/TathanDev/Graveyards/wiki/Gravestone-Actions#default-available-actions) )
