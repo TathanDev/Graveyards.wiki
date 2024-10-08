@@ -1,6 +1,6 @@
 ## The Structure 
 
-```
+```json
 {
   "id": "graveyards:rising_of_the_dead",
   "level": 1,
