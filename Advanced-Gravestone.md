@@ -70,3 +70,11 @@ You should read the Basic Gravestone page first 😉
 *** 
 
 `actions` : a list of ResourceKey of GravestoneActions (The default ones can be seen here : [https://github.com/TathanDev/Graveyards/wiki/Gravestone-Actions#default-available-actions](https://github.com/TathanDev/Graveyards/wiki/Gravestone-Actions#default-available-actions) )
+
+## Custom Win Message
+You can create a custom win message. You can add theses args in your message : `player name` and `gravestone_level`.
+The `your_modid` and `your_gravestone` should be the same as your resourcelocation (`id`).
+
+```json
+  "gravestone.your_modid.your_gravestone": "Congrats %s ! You defeated this level %s gravestone !",
+```
